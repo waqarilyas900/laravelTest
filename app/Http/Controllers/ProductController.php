@@ -28,4 +28,9 @@ class ProductController extends Controller
             return redirect()->route('products.index')->with('error', 'Failed to create product');
         }
     }
+
+    public function getProduct() {
+        $products = Product::all();
+        return response()->json($products);
+    }
 }

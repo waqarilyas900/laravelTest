@@ -29,6 +29,7 @@
     </style>
 </head>
 <body class="bg-gray-100">
+
     <div class="flex h-screen">
         <!-- Sidebar -->
         <div class="w-64 bg-white shadow-md">
